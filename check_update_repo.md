@@ -6,7 +6,7 @@ High level function in the `combine_sources` library that determines whether the
 - [optional] <bool> `record` [default: `False`]: in case an update is issued, a new time stamp with the current time is written into `lastddate_filename` 
 
 # Output
-- <bool> update_repo
+- <bool> `update_repo`
 
 # Workflow
 

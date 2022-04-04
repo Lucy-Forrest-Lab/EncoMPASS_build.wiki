@@ -1,12 +1,12 @@
 High level function in the `combine_sources` library that determines whether the present EncoMPASS repository must be updated. This is the function that commands update in a regular-update use of an EncoMPASS repository. In case a new EncoMPASS repository is instanced, the "update" instruction is interpreted as a "create" instruction.
 
 # Input
-- <OrderedDict> `options` data structure
-- <str> `lastddate_filename`: path to the log file where update dates are written. ASSUMPTION: the file is in the main directory of the current EncoMPASS repository
-- [optional] <bool> `record` [default: `False`]: in case an update is issued, a new time stamp with the current time is written into `lastddate_filename` 
+- `<OrderedDict>` `options` data structure
+- `<str>` `lastddate_filename`: path to the log file where update dates are written. ASSUMPTION: the file is in the main directory of the current EncoMPASS repository
+- [optional] `<bool>` `record` [default: `False`]: in case an update is issued, a new time stamp with the current time is written into `lastddate_filename` 
 
 # Output
-- <bool> `update_repo`
+- `<bool>` `update_repo`
 
 # Workflow
 

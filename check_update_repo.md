@@ -2,7 +2,7 @@ High level function in the `combine_sources` library that determines whether the
 
 # Input
 - `<OrderedDict>` `options` data structure
-- `<str>` `lastddate_filename`: path to the log file where update dates are written. ASSUMPTION: the file is in the main directory of the current EncoMPASS repository
+- `<OrderedDict>` `locations`: data structure
 - [optional] `<bool>` `record` [default: `False`]: in case an update is issued, a new time stamp with the current time is written into `lastddate_filename` 
 
 # Output

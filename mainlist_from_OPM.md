@@ -33,10 +33,10 @@ Creates and fills `ids`, a list of 3-tuples with the following format: `(<int>ID
 4. *Calls* `write_OPM_representation_chart` for writing the list of OPM representative and derivative entries
 
 5. Prints the statistics associated with this step:
-  - current number of OPM representative entries *of type 1* in the OPM database;
-  - current *total* number of OPM secondary entries in the OPM database;
-  - current number of OPM secondary entries *associated with a representative of type 1* in the OPM database;
-  - number of selected OPM representative entries (through the `sample_structures` option);
-  - number of selected OPM derivative entries (through the `sample_structures` option);
-  - number of "temporary" OPM representative entries, that have been included only for allowing some OPM derivative entries to be correctly described;
-  - number of non-recognized entries in the (optional) `sample_structures` list.
+    * current number of OPM representative entries *of type 1* in the OPM database;
+    * current *total* number of OPM secondary entries in the OPM database;
+    * current number of OPM secondary entries *associated with a representative of type 1* in the OPM database;
+    * number of selected OPM representative entries (through the `sample_structures` option);
+    * number of selected OPM derivative entries (through the `sample_structures` option);
+    * number of "temporary" OPM representative entries, that have been included only for allowing some OPM derivative entries to be correctly described;
+    * number of non-recognized entries in the (optional) `sample_structures` list.

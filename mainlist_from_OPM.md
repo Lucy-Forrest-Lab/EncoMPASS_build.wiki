@@ -24,10 +24,19 @@ OPM groups its entries in representation groups. Entries in a same representatio
 # Workflow
 
 1. Downloads the current full list of OPM representative entries of type 1 (Transmembrane, that include the 3 classes Alpha-helical polytopic, Bitopic proteins, Beta-barrel transmembrane). The list is a data structure in `json` format. If the `offline` and `from_repo` options are set, it copies the list from the specified path.
-Makes a list of 3-tuples with the following format: `(<int>ID, <str>PDBID, <bool>is_temporary)`. A temporary entry (for which `is_temporary` will be `True`) is an OPM representative entry that has been included only for allowing one or more of its secondary entries to be described, and it will be removed right after having accomplished its purpose, in the `scan_OPM` function. At this stage, all entries have `is_temporary` set to `False`, but the status can be changed later (see 3.)
+Creates and fills `ids`, a list of 3-tuples with the following format: `(<int>ID, <str>PDBID, <bool>is_temporary)`. A temporary entry (for which `is_temporary` will be `True`) is an OPM representative entry that has been included only for allowing one or more of its secondary entries to be described, and it will be removed right after having accomplished its purpose, in the `scan_OPM` function. At this stage, all entries have `is_temporary` set to `False`, but the status can be changed later (see 3.)
 
-2. Downloads the current full list of OPM secondary entries. The list is a data structure in `json` format. This data structure is scanned in order to build a dictionary associating each OPM representative entry with all its OPM secondary entries (`<str>PDBID -> [<str>PDBID, ...]`)
+2. Downloads the current full list of OPM secondary entries. The list is a data structure in `json` format. This data structure is scanned in order to build `secrep_d`, a dictionary associating each OPM representative entry with all its OPM secondary entries (`<str>PDBID -> [<str>PDBID, ...]`)
 
 3. If the option `sample_structures` is set, it selects the primary and secondary entries corresponding to the `sample_structures` set. When this set contains an OPM secondary entry but not the corresponding OPM representative structure, the latter gets temporarily added to the set, with the `is_temporary` tag set to `True`. This structure will only be present until all the information from OPM hasn't been collected and recorded.
 
+4. *Calls* `write_OPM_representation_chart` for writing the list of OPM representative and derivative entries
 
+5. Prints the statistics associated with this step:
+  - current number of OPM representative entries *of type 1* in the OPM database;
+  - current *total* number of OPM secondary entries in the OPM database;
+  - current number of OPM secondary entries *associated with a representative of type 1* in the OPM database;
+  - number of selected OPM representative entries (through the `sample_structures` option);
+  - number of selected OPM derivative entries (through the `sample_structures` option);
+  - number of "temporary" OPM representative entries, that have been included only for allowing some OPM derivative entries to be correctly described;
+  - number of non-recognized entries in the (optional) `sample_structures` list.

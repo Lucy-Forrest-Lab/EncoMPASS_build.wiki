@@ -1,6 +1,4 @@
-Welcome to the EncoMPASS wiki!
-
-Here you will find information for developers of the Encompass database code and users of the local database.
+Welcome to the EncoMPASS wiki! Here you will find information for developers of the Encompass database code and users of the local database.
 *This wiki is a work in progress, and parts of it may still be under construction*
 
 ### Quick start

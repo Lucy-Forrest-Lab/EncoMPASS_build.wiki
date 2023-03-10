@@ -13,4 +13,6 @@ See [flowchart of main functions](https://drive.google.com/file/d/1n47c5BokrCFTN
 
 ### Reference info
 File format conventions & parsing, e.g. mmCIF  
-Labguru [protocol](https://my.labguru.com/knowledge/protocols/241) for running encompass steps
+
+### Steps for running database build
+Instructions for building the database are described in the [Labguru protocol](https://my.labguru.com/knowledge/protocols/241) 

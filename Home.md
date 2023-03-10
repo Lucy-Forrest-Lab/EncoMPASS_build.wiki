@@ -8,9 +8,9 @@ How to install, initialize the database, create python environments, and info ab
 Structure of the database filesystem, location of key files, dictionary versions and how to query them
 
 ### Main code
-Relevant info on code and functions for running the main steps in creating the EncoMPASS database
+Relevant info on code and functions for running the main steps in creating the EncoMPASS database.  
 See [flowchart of main functions](https://drive.google.com/file/d/1n47c5BokrCFTNjUYhARxEsgStCzS0Aj3/view) for reference
 
 ### Reference info
-File format conventions & parsing, e.g. mmCIF
+File format conventions & parsing, e.g. mmCIF  
 Labguru [protocol](https://my.labguru.com/knowledge/protocols/241) for running encompass steps

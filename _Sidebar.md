@@ -11,7 +11,7 @@ Navigating the database
 
 Main code
 - [OPM parsing](https://github.com/Lucy-Forrest-Lab/EncoMPASS/wiki/mainlist_from_OPM)
-- [Useful definitions]
+- [Write OPM representation chart](https://github.com/Lucy-Forrest-Lab/EncoMPASS/wiki/write_OPM_representation_chart)
 - Symmetry
 
 Reference info

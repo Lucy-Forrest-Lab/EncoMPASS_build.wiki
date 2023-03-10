@@ -14,6 +14,7 @@ Main code
 - [Write OPM representation chart](https://github.com/Lucy-Forrest-Lab/EncoMPASS/wiki/write_OPM_representation_chart)
 - Symmetry
 - [Check repo update](https://github.com/Lucy-Forrest-Lab/EncoMPASS/wiki/check_update_repo)
+- Creating xml and squashfs
 
 Reference info
 - mmCIF format

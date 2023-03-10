@@ -1,1 +1,17 @@
 Welcome to the EncoMPASS wiki!
+
+Here you will find information for developers of the Encompass database code and users of the local database.
+*This wiki is a work in progress, and parts of it may still be under construction*
+
+### Quick start
+How to install, initialize the database, create python environments, and info about singularity containers
+
+### Navigating the database
+Structure of the database filesystem, location of key files, dictionary versions and how to query them
+
+### Main code
+Relevant info on code and functions for running the main steps in creating the EncoMPASS database
+See [flowchart of main functions](https://drive.google.com/file/d/1n47c5BokrCFTNjUYhARxEsgStCzS0Aj3/view) for reference
+
+### Reference info
+File format conventions & parsing, e.g. mmCIF

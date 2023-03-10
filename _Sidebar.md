@@ -11,8 +11,11 @@ Navigating the database
 
 Main code
 - [OPM parsing](https://github.com/Lucy-Forrest-Lab/EncoMPASS/wiki/mainlist_from_OPM)
+- [Useful definitions]
 - Symmetry
 
 Reference info
 - mmCIF format
-- [mmCIF parser](https://github.com/Lucy-Forrest-Lab/EncoMPASS/wiki/mmCIF-format-parser)
+- [OPM primary (representative) list](https://github.com/Lucy-Forrest-Lab/EncoMPASS/wiki/representatives.txt)
+- [mmCIF format parser](https://github.com/Lucy-Forrest-Lab/EncoMPASS/wiki/mmCIF-format-parser)
+- [mmCIF coordinate parser](https://github.com/Lucy-Forrest-Lab/EncoMPASS/wiki/mmCIF-coordinate-parser)

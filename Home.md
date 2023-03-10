@@ -1,6 +1,10 @@
 Welcome to the EncoMPASS wiki! Here you will find information for developers of the Encompass database code and users of the local database.
 *This wiki is a work in progress, and parts of it may still be under construction*
 
+### Steps for running database build
+Instructions for building the database are described in the [Labguru protocol](https://my.labguru.com/knowledge/protocols/241)  
+All other info should be in wiki pages - see sidebar
+
 ### Quick start
 How to install, initialize the database, create python environments, and info about singularity containers
 
@@ -13,6 +17,3 @@ See [flowchart of main functions](https://drive.google.com/file/d/1n47c5BokrCFTN
 
 ### Reference info
 File format conventions & parsing, e.g. mmCIF  
-
-### Steps for running database build
-Instructions for building the database are described in the [Labguru protocol](https://my.labguru.com/knowledge/protocols/241) 

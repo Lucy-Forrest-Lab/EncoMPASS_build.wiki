@@ -10,9 +10,9 @@ Navigating the database
 - dictionary versions and how to query them
 
 Main code
-- OPM and PDB steps
+- [OPM parsing](https://github.com/Lucy-Forrest-Lab/EncoMPASS/wiki/mainlist_from_OPM)
 - Symmetry
 
 Reference info
 - mmCIF format
-- mmCIF parsing
+- [mmCIF parser](https://github.com/Lucy-Forrest-Lab/EncoMPASS/wiki/mmCIF-format-parser)

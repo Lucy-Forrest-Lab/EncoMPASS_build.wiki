@@ -6,7 +6,7 @@ Quick start
 - running locusts for encompass
 
 Navigating the database
-- database filesystem structure
+- database [filesystem structure]
 - location of key files
 - dictionary versions and how to query them
 

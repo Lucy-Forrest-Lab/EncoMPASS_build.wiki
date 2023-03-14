@@ -3,6 +3,7 @@ Quick start
 - working with environments
 - installing the code 
 - [singularity containers](https://github.com/Lucy-Forrest-Lab/EncoMPASS/wiki/Singularity-containers)
+- running locusts for encompass
 
 Navigating the database
 - database filesystem structure

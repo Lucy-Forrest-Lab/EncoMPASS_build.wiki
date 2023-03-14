@@ -2,7 +2,7 @@ Quick start
 - initializing the database
 - working with environments
 - installing the code 
-- singularity containers
+- [singularity containers](https://github.com/Lucy-Forrest-Lab/EncoMPASS/wiki/Singularity-containers)
 
 Navigating the database
 - database filesystem structure

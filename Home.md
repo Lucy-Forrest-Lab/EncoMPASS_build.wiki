@@ -6,7 +6,8 @@ Instructions for building the database are described in the [Labguru protocol](h
 All other info should be in wiki pages - see sidebar.  
 
 ### Quick start
-How to install, initialize the database, create python environments, and info about singularity containers
+How to install, initialize the database, create python environments, and info about singularity containers. 
+Includes a quick-reference for how to use [locusts](https://github.com/EdoardoSarti/locusts) for HPC environments. 
 
 ### Navigating the database
 Structure of the database filesystem, location of key files, dictionary versions and how to query them

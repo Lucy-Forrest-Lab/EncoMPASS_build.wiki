@@ -19,6 +19,7 @@ Main code
 
 Reference info
 - mmCIF format
+- [Input text file formatting](https://github.com/Lucy-Forrest-Lab/EncoMPASS/wiki/Formatting-of-input-files)
 - [OPM primary (representative) list](https://github.com/Lucy-Forrest-Lab/EncoMPASS/wiki/representatives.txt)
 - [mmCIF format parser](https://github.com/Lucy-Forrest-Lab/EncoMPASS/wiki/mmCIF-format-parser)
 - [mmCIF coordinate parser](https://github.com/Lucy-Forrest-Lab/EncoMPASS/wiki/mmCIF-coordinate-parser)

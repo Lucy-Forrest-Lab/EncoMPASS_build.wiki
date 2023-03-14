@@ -6,7 +6,7 @@ Quick start
 - running locusts for encompass
 
 Navigating the database
-- database [filesystem structure]
+- database [filesystem structure](https://github.com/Lucy-Forrest-Lab/EncoMPASS/wiki/Filesystem-organization)
 - location of key files
 - dictionary versions and how to query them
 

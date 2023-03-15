@@ -1,14 +1,15 @@
 Quick start
-- initializing the database
-- working with environments
-- installing the code 
-- [singularity containers](https://github.com/Lucy-Forrest-Lab/EncoMPASS/wiki/Singularity-containers)
-- running locusts for encompass
+- Initializing the database
+- [Setting file permissions](https://github.com/Lucy-Forrest-Lab/EncoMPASS/wiki/Setting-file-access-permissions)
+- Working with environments
+- Installing the code 
+- [Singularity containers](https://github.com/Lucy-Forrest-Lab/EncoMPASS/wiki/Singularity-containers)
+- Running locusts for encompass, examples
 
 Navigating the database
-- database [filesystem structure](https://github.com/Lucy-Forrest-Lab/EncoMPASS/wiki/Filesystem-organization)
-- location of key files
-- dictionary versions and how to query them
+- Database [filesystem structure](https://github.com/Lucy-Forrest-Lab/EncoMPASS/wiki/Filesystem-organization)
+- Location of key files
+- Dictionary versions and how to query them
 
 Main code
 - [OPM parsing](https://github.com/Lucy-Forrest-Lab/EncoMPASS/wiki/mainlist_from_OPM)

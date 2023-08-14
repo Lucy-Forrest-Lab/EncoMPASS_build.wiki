@@ -12,6 +12,7 @@ Navigating the database
 - **Dictionary versions and how to query them**
 
 Main code
+- [Code overview](https://github.com/Lucy-Forrest-Lab/EncoMPASS/wiki/table_of_code_descriptions)
 - [OPM parsing](https://github.com/Lucy-Forrest-Lab/EncoMPASS/wiki/mainlist_from_OPM)
 - [Write OPM representation chart](https://github.com/Lucy-Forrest-Lab/EncoMPASS/wiki/write_OPM_representation_chart)
 - [Structure alignment decision criteria](https://github.com/Lucy-Forrest-Lab/EncoMPASS/wiki/Structure-alignment-decision-criteria)

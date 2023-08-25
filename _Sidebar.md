@@ -19,6 +19,7 @@ Main code
 - Symmetry
 - [Check repo update](https://github.com/Lucy-Forrest-Lab/EncoMPASS/wiki/check_update_repo)
 - Creating xml and squashfs
+    - see [flowchart](https://drive.google.com/file/d/1_NF0hKuFvDnksXw-5fnpuiwm58QrS7UO/view?usp=sharing)
 
 Reference info
 - mmCIF format

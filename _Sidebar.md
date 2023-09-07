@@ -9,7 +9,12 @@ Quick start
 Navigating the database
 - Database [filesystem structure](https://github.com/Lucy-Forrest-Lab/EncoMPASS/wiki/Filesystem-organization)
 - Location of key files
-- **Dictionary versions and how to query them**
+- Data structures
+    - `locations`
+    - `options`
+    - `str_data`
+    - `str_data` versions and how to query them
+
 
 Main code
 - [Code overview](https://github.com/Lucy-Forrest-Lab/EncoMPASS/wiki/table_of_code_descriptions)

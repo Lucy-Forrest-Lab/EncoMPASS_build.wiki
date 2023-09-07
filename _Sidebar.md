@@ -8,7 +8,9 @@ Quick start
 
 Navigating the database
 - Database [filesystem structure](https://github.com/Lucy-Forrest-Lab/EncoMPASS/wiki/Filesystem-organization)
-- Location of key files
+- Key files
+    - define_locations.txt
+    - str_data_entry_current.json
 - Data structures
     - [`locations`](https://github.com/Lucy-Forrest-Lab/EncoMPASS/wiki/the-%60locations%60-data-structure)
     - `options`

@@ -1,0 +1,1 @@
+The instruction file is one of the few mandatory arguments for running EncoMPASS.

@@ -10,7 +10,7 @@ Navigating the database
 - Database [filesystem structure](https://github.com/Lucy-Forrest-Lab/EncoMPASS/wiki/Filesystem-organization)
 - Key files
     - instruction_file.txt
-    - define_locations.txt
+    - [define_locations.txt](https://github.com/Lucy-Forrest-Lab/EncoMPASS/wiki/The-%60define_locations.txt%60-file)
     - str_data_entry_current.json
 - Data structures
     - [`locations`](https://github.com/Lucy-Forrest-Lab/EncoMPASS/wiki/the-%60locations%60-data-structure)

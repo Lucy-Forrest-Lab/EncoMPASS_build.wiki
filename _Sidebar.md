@@ -15,7 +15,7 @@ Navigating the database
     - [`locations`](https://github.com/Lucy-Forrest-Lab/EncoMPASS/wiki/the-%60locations%60-data-structure)
     - `options`
     - [`str_data`](https://github.com/Lucy-Forrest-Lab/EncoMPASS/wiki/The-main-data-structure:-%60str_data%60)
-        - querying `str_data`
+        - [querying `str_data`](https://github.com/Lucy-Forrest-Lab/EncoMPASS/wiki/querying-%60str_data%60-:-%60extract_from_distr.py%60)
 
 
 Main code

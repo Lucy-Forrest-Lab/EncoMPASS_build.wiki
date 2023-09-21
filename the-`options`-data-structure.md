@@ -11,7 +11,7 @@ The data structure is an ordered dictionary (`collections.OrderedDict`) containi
 - `EXECUTION`: execution mode: debug, rerun, update, etc.
 - `ALL`: contains all the keys from the aforementioned sections in a more convenient format
 
-The keys inside each section (except the `ALL` section) are 2-uples composed by the short and long key name as defined in `load options`. Both short and long key names are unique (except for keys withot short name): this is what allows `ALL` to have all short and long keys connected to the relative option.
+The keys inside each section (except the `ALL` section) are 2-uples composed of the short and long key names, as defined in `load options`. Both short and long key names are unique (except for keys without a short name): this is what allows `ALL` to have all short and long keys connected to the relative option.
 
 Example: you can call
 ```python
@@ -28,7 +28,7 @@ or
 options['ALL']['seqid_thr']
 ```
 
-The structure is filled by steps:
+The structure is filled in the following steps:
 - The function `command_line_parser` is called: a local copy of the `options` data structure is initialized via `load_options`;
 - The function `instruction_file_parser` is called: another local copy of the `options` data structure is initialized via `load_options`;
 - The function `check_options` is called, taking the two copies of the `options` data structure. The function sets the correct priorities (e.g., if the same option is specified in the command line and in the instruction file, the command line one will be considered), checks the compatibility of the chosen options, and returns the final `options` data structure.

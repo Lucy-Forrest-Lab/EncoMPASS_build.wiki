@@ -1,4 +1,4 @@
-`str_data` collects all the sequence, structure and symmetry information about each EncoMPASS entries, included the process each of them underwent during the EncoMPASS run. `str_data` is a dictionary whose keys are the PDB entries considered by EncoMPASS. Each key is associated to a FixedDictionary that collects all the information about the entry.
+`str_data` collects all the sequence, structure, and symmetry information about each EncoMPASS entry, including the process that each of them underwent during the EncoMPASS run. `str_data` is a dictionary whose keys are the PDB entries considered by EncoMPASS. Each key is associated to a FixedDictionary that collects all the information about the entry.
 
 For creating a new, empty instance of `str_data`, use the function `define_str_data_entry` from the module `supporting_functions`. This function reads the `str_data_entry_current.json` template file and creates the FixedDictionary that corresponds to that template. 
 `str_data` can be written into and read from a .pkl file:

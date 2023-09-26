@@ -11,7 +11,7 @@ Navigating the database
 - Key files
     - [instruction_file.txt](https://github.com/Lucy-Forrest-Lab/EncoMPASS/wiki/Compiling-and-using-an-instruction-file)
     - [define_locations.txt](https://github.com/Lucy-Forrest-Lab/EncoMPASS/wiki/The-%60define_locations.txt%60-file)
-    - str_data_entry_current.json
+    - [str_data_entry_current.json](https://github.com/Lucy-Forrest-Lab/EncoMPASS/wiki/The-%60str_data_entry_current.json%60-file)
 - Data structures
     - [`locations`](https://github.com/Lucy-Forrest-Lab/EncoMPASS/wiki/the-%60locations%60-data-structure)
     - [`options`](https://github.com/Lucy-Forrest-Lab/EncoMPASS/wiki/the-%60options%60-data-structure)

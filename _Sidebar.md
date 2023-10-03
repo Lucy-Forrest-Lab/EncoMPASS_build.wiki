@@ -30,7 +30,6 @@ Main code
     - see [flowchart](https://drive.google.com/file/d/1_NF0hKuFvDnksXw-5fnpuiwm58QrS7UO/view?usp=sharing)
 
 Reference info
-- mmCIF format
 - [Input text file formatting](https://github.com/Lucy-Forrest-Lab/EncoMPASS/wiki/Formatting-of-input-files)
 - [OPM primary (representative) list](https://github.com/Lucy-Forrest-Lab/EncoMPASS/wiki/representatives.txt)
 - [mmCIF format parser](https://github.com/Lucy-Forrest-Lab/EncoMPASS/wiki/mmCIF-format-parser)

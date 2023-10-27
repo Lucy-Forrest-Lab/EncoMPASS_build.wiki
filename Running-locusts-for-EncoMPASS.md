@@ -16,8 +16,7 @@ The frontend function is the `launch` function of the `swarm` library. The compu
 
 ## Execution flow
 Locusts's workflow can be divided in the following steps:
-1. Initialization and input file parsing
-   Locusts's parameters are set by parsing the input parameter file. The parameters not specified in the file will be set to default values.
+1. **Initialization and input file parsing**. Locusts's parameters are set by parsing the input parameter file. The parameters not specified in the file will be set to default values.
 2. Creation of the filesystem where calculations will take place
 3. Creation of the execution and management scripts for running and distributing the jobs on the specified machine(s)
 4. Job launching and supervision

@@ -22,6 +22,7 @@ The frontend function is the `launch` function of the `swarm` library. The compu
 - `parf` : path of a locusts parameter file
 - `cmd` : bash command template
 - `code` : job code that will be used to label files/jobs
+
 Remind this is not an exhaustive list of the necessary arguments for running locusts. For more detail, please check out the *Default mode* and *Custom mode* pages. 
 
 ## Execution flow

@@ -13,7 +13,7 @@ Locusts is compatible with Singularity/Apptainer containerization. For better po
 
 The EncoMPASS options regarding locusts settings are the following:
 - Singularity/Apptainer paths to the used external executables:
-    * `-sigppm`, `--sig_ppm_path [Default: `'/EncoMPASS/ppm/immers'`]
+    * `-sigppm`, `--sig_ppm_path` [Default: `'/EncoMPASS/ppm/immers'`]
     * `-sigmuscle`, `--sig_muscle_path` [Default: `'/EncoMPASS/muscle3.8.31/muscle3.8.31_i86linux64'`]
     * `-sigcesymm`, `--sig_cesymm_path` [Default: `'/EncoMPASS/cesymm-2.1.0/runCESymm.sh'`]
     * `-sigcesymmsmall`, `--sig_cesymm_small_path` [Default: `'/EncoMPASS/cesymm-2.1.0/runCESymm_small.sh'`]

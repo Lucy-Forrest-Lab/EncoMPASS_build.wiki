@@ -21,11 +21,17 @@ The EncoMPASS options regarding locusts settings are the following:
     * `-sigquatsymm`, `--sig_quatsymm_path` [Default: `'/EncoMPASS/quatsymm-2.2.3-SNAPSHOT/runQuatSymm.sh'`]
     * `-sigfrtmalign`, `--sig_frtmalign_path` [Default: `'/EncoMPASS/frtmalign/frtmalign'`]
     * `-sigdssp`, `--sig_dssp_path` [Default: `'/EncoMPASS/dssp-3.1.4/bin/mkdssp'`]
-- `-hpc`, `--run_on_hpc` [Default: `False`]: set `False` if you want to run the locusts job on your local machine, `True` if on a Slurm-running cluster
-
+- Main options
+    * `-hpc`, `--run_on_hpc` [Default: `False`]: set `False` if you want to run the locusts job on your local machine, `True` if on a Slurm-running cluster
+    * `-code`, `--main_code` [Default: a dated string starting with `ENC`]: string used for labeling jobs and service files
 - Options for running on your local machine
     * `-np`, `--number_of_processors` [Default: `1`]: number of processors locusts will use for running the job on your local machine. This amount does _not_ include the locusts manager itself (which will take one extra processor).
 - Options for running on a Slurm-running cluster
+    * `-host`, `--host_name` [Default: no default]: name of the host cluster. This must be the name of the frontend machine of the cluster
+    * `-partition` `--hpc_partition` [Default: ]
+
+
+### UNTIL HERE
 
     options['RUN'][('np', 'number_of_processors')] = '1'
     options['RUN'][('code', 'main_code')] = 'ENC' + datetime.datetime.fromtimestamp(time.time()).strftime('%Y%m%d') + 'XXXX'

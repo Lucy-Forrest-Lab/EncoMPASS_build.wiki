@@ -102,6 +102,7 @@ locusts.swarm.launch(
   cmd=command_template,
   parf=parameter_file
 )
+```
 
 This function will initiate a cycle of remote checks that will keep the user updated on how many tasks are still pending and how many have been run. At the end of the execution, `locusts` will print a short summary on screen.
 

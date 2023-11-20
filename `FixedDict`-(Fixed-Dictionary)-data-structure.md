@@ -15,13 +15,17 @@ fd = FixedDict(json.loads(open("FD_test_1.txt", 'r').read(), object_hook=object_
 ```
 NB: the `object_decoder` function is also defined in `supporting_functions`
 
-## Saving a `FixedDict` 
+## Saving and converting a `FixedDict` into standard data structures
 
 The Fixed Dictionary cannot be saved as a `pickle` file. (Pay attention: a lot of compressed formats go through `pickle` and will thus suffer the same consequences). In order to save a `FixedDict`, you have to convert it into standard data structures and then save it in the format you wish, like in this example:
 
 ```python
 pickle.dump(fd.show_dictionary(deeptransparency=True, annotate=True), open("test.pkl", "wb"))
 ```
+
+## Reading a `FixedDict`
+
+The Fixed Dictionary can be read as a normal dictionary, i.e. through iteration of its keys, by accessing a specific key-value pair, etc.
 
 
 ## Methods

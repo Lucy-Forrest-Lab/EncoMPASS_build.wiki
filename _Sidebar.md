@@ -17,6 +17,8 @@ Navigating the database
     - [`options`](https://github.com/Lucy-Forrest-Lab/EncoMPASS/wiki/the-%60options%60-data-structure)
     - [`str_data`](https://github.com/Lucy-Forrest-Lab/EncoMPASS/wiki/The-main-data-structure:-%60str_data%60)
         - [querying `str_data`](https://github.com/Lucy-Forrest-Lab/EncoMPASS/wiki/querying-%60str_data%60-:-%60extract_from_distr.py%60)
+    - [`FixedDict`](https://github.com/Lucy-Forrest-Lab/EncoMPASS/wiki/%60FixedDict%60-(Fixed-Dictionary)-data-structure)
+    - [`FixedList`](https://github.com/Lucy-Forrest-Lab/EncoMPASS/wiki/%60FixedList%60-(Fixed-List)-data-structure)
 
 
 Main code

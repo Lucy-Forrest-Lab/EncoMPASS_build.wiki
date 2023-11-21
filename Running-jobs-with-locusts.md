@@ -3,7 +3,7 @@ Locusts is a Python package for distributing large amounts of short jobs on a lo
 - Sequence alignments with MUSCLE
 - Membrane protein model immersions with PPM
 - Structure alignments with Fr-TM-Align
-- Symmetric region detection with Ce-Symm and SymD
+- Symmetric region detection with CE-Symm and SymD
 - Analysis plot creation
 
 In general, locusts uses a parameter file containing the information needed for distributing the jobs. EncoMPASS automatically compiles the needed locusts parameter file as well as preparing the rest of the required input files, and incorporates a range of options in order for the user to set the correct locusts parameters for running on the wanted machine/cluster.

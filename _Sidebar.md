@@ -4,7 +4,7 @@ Quick start
 - Working with environments
 - Installing the code 
 - **[Singularity containers](https://github.com/Lucy-Forrest-Lab/EncoMPASS/wiki/Singularity-containers)**
-- Running locusts for encompass, examples
+- [Running locusts for EncoMPASS](https://github.com/Lucy-Forrest-Lab/EncoMPASS/wiki/Running-jobs-with-locusts)
 
 Navigating the database
 - Database [filesystem structure](https://github.com/Lucy-Forrest-Lab/EncoMPASS/wiki/Filesystem-organization)
